@@ -1,31 +1,31 @@
 using UnityEngine;
 
-[CreateAssetMenu(fileName = "NewFoodData", menuName = "BreakfastBuilder/FoodData")]
+[CreateAssetMenu(fileName = "NewFoodData", menuName = "BreakfastBuilder/Food Data")]
 public class FoodData : ScriptableObject
 {
-    [Header("基本情報")]
-    [Tooltip("食材または料理の名前")]
+    [Header("Basic Info")]
+    [Tooltip("Name of the ingredient or dish.")]
     public string foodName;
 
-    [Tooltip("進化レベル（1が最初の食材、数字が大きいほど進化形）")]
+    [Tooltip("Evolution level (1 is the base ingredient; higher values are evolved forms).")]
     public int level;
 
-    [Header("見た目")]
-    [Tooltip("Inspectorとゲーム内で表示されるアイコン")]
+    [Header("Appearance")]
+    [Tooltip("Icon shown in the Inspector and in-game.")]
     public Sprite icon;
 
-    [Tooltip("ゲーム内で生成されるPrefab")]
+    [Tooltip("Prefab spawned in the game.")]
     public GameObject prefab;
 
-    [Header("物理パラメータ")]
-    [Tooltip("オブジェクトのサイズ（Scaleに反映される）")]
+    [Header("Physics")]
+    [Tooltip("Object size (applied to scale).")]
     public float size = 1.0f;
 
-    [Header("スコア")]
-    [Tooltip("この食材/料理が完成したときのスコア")]
+    [Header("Score")]
+    [Tooltip("Score awarded when this ingredient or dish is completed.")]
     public int score = 50;
 
-    [Header("分類")]
-    [Tooltip("生の食材（米、卵など）か、料理（ご飯、卵焼き）か")]
+    [Header("Category")]
+    [Tooltip("True if cooked (e.g. rice bowl, omelet); false if raw (e.g. rice, egg).")]
     public bool isCookedFood = false;
 }

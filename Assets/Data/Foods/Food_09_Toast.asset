@@ -18,4 +18,4 @@ MonoBehaviour:
   prefab: {fileID: 0}
   size: 0.9
   score: 50
-  isCookedFood: 0
+  isCookedFood: 1

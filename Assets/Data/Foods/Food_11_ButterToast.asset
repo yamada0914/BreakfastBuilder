@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f54af34705cfc4321aba564d5fba6389, type: 3}
   m_Name: Food_11_ButterToast
   m_EditorClassIdentifier: 
-  foodName: 
-  level: 0
+  foodName: "\u30D0\u30BF\u30FC\u30C8\u30FC\u30B9\u30C8"
+  level: 3
   icon: {fileID: 0}
   prefab: {fileID: 0}
   size: 1
-  score: 50
-  isCookedFood: 0
+  score: 100
+  isCookedFood: 1

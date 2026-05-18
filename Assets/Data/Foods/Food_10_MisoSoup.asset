@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f54af34705cfc4321aba564d5fba6389, type: 3}
   m_Name: Food_10_MisoSoup
   m_EditorClassIdentifier: 
-  foodName: "\u30C8\u30FC\u30B9\u30C8"
+  foodName: "\u5473\u564C\u6C41"
   level: 2
   icon: {fileID: 0}
   prefab: {fileID: 0}
-  size: 0.9
-  score: 50
-  isCookedFood: 0
+  size: 0.8
+  score: 80
+  isCookedFood: 1

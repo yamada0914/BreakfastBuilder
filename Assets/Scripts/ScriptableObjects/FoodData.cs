@@ -28,4 +28,8 @@ public class FoodData : ScriptableObject
     [Header("Category")]
     [Tooltip("True if cooked (e.g. rice bowl, omelet); false if raw (e.g. rice, egg).")]
     public bool isCookedFood = false;
+
+    [Header("Evolution")]
+    [Tooltip("The next evolution level of this ingredient or dish.")]
+    public FoodData nextEvolution;
 }

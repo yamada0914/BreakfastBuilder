@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: af0838f1427214b4dbe46d23c67afbb5, type: 3}
   m_Name: Recipe_02_ButterToast
   m_EditorClassIdentifier: 
-  ingredient1: {fileID: 0}
-  ingredient2: {fileID: 0}
-  result: {fileID: 0}
+  ingredient1: {fileID: 11400000, guid: 0fe4977f4e2874f449857aa17e1f060c, type: 2}
+  ingredient2: {fileID: 11400000, guid: 254336ba0a7464285914f0ddc9be8015, type: 2}
+  result: {fileID: 11400000, guid: b39ce8619ff5d4de4b1b649b221b4236, type: 2}
   bonusScore: 80

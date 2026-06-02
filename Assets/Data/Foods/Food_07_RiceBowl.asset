@@ -15,7 +15,7 @@ MonoBehaviour:
   foodName: "\u3054\u98EF"
   level: 2
   icon: {fileID: 0}
-  prefab: {fileID: 0}
+  prefab: {fileID: 1355893935412312633, guid: 1e8db9d07d8054cc2b92c55e51bfc190, type: 3}
   size: 0.8
   score: 50
   isCookedFood: 1

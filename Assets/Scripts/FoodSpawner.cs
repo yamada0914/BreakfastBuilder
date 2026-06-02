@@ -19,6 +19,13 @@ public class FoodSpawner : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        // Skip input if the game is over
+        if(GameOverManager.Instance != null && GameOverManager.Instance.IsGameOver)
+        {
+            return;
+        }
+
+        // Detect left mouse click
         if (Input.GetMouseButtonDown(0))
         {
             SpawnFood();

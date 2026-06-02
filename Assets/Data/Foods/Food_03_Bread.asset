@@ -19,4 +19,4 @@ MonoBehaviour:
   size: 0.7
   score: 10
   isCookedFood: 0
-  nextEvolution: {fileID: 0}
+  nextEvolution: {fileID: 11400000, guid: 0fe4977f4e2874f449857aa17e1f060c, type: 2}
